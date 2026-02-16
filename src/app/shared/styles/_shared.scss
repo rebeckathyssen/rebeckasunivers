@@ -1,0 +1,322 @@
+// ============================================
+// SHARED STYLES FOR ALL PAGE COMPONENTS
+// ============================================
+
+// COLOR PALETTE
+// Primary: Teal (#2a8080, #45968c)
+// Neutral: Beige/Cream (#f5f5dc, rgba(245, 235, 210))
+// 
+// RECOMMENDED SECONDARY COLOR OPTIONS:
+// 1. Dusty Rose: #d4a5a5 or rgba(212, 165, 165) - soft, feminine, calming
+// 2. Warm Coral: #e8b4a0 or rgba(232, 180, 160) - gentle warmth, inviting
+// 3. Soft Terracotta: #d4a699 or rgba(212, 166, 153) - earthy, grounding
+// 4. Blush Pink: #e6c9c9 or rgba(230, 201, 201) - very subtle, elegant
+// 
+// My recommendation: Dusty Rose (#d4a5a5) - it complements teal beautifully,
+// adds warmth without being harsh, and fits the calm wellness aesthetic perfectly.
+// Use it for accent elements, hover states, or decorative details.
+// ============================================
+
+// Page Container (used by all pages)
+.page-container {
+  background: linear-gradient(180deg, 
+    rgba(245, 235, 210, 0.4) 0%, 
+    rgba(245, 245, 220, 0.6) 25%, 
+    rgba(240, 230, 200, 0.5) 50%, 
+    rgba(245, 245, 220, 0.6) 75%, 
+    rgba(245, 235, 210, 0.4) 100%
+  );
+  min-height: calc(100vh - 5rem);
+  padding-top: 5rem;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+      radial-gradient(ellipse at 20% 30%, rgba(69, 150, 140, 0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 70%, rgba(42, 128, 128, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+  }
+}
+
+// Section Layout
+.section {
+  padding: 4rem 2rem;
+  position: relative;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+// Decorative Elements
+.decorative-line {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(69, 150, 140, 0.5), transparent);
+  position: relative;
+
+  &::before {
+    content: '~';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(69, 150, 140, 0.6);
+    font-size: 1.5rem;
+  }
+}
+
+// Section Title
+.section-title {
+  font-family: 'Georgia', serif;
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: #2a8080;
+  font-style: italic;
+  text-align: center;
+  margin: 0;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+// Card Components
+.card {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: rgba(245, 245, 220, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(245, 245, 220, 0.4);
+  display: flex;
+  flex-direction: column;
+  
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+    background: rgba(245, 245, 220, 0.75);
+  }
+  
+  &:focus-within {
+    outline: 3px solid rgba(42, 128, 128, 0.5);
+    outline-offset: 4px;
+  }
+}
+
+.card-image {
+  width: 100%;
+  height: 280px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(42, 128, 128, 0.35) 100%);
+  opacity: 0.8;
+}
+
+.card-content {
+  padding: 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.card-title {
+  font-family: 'Georgia', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #2a8080;
+  margin: 0 0 1rem 0;
+  font-style: italic;
+}
+
+.card-description {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+// Card Grid Layout
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  padding: 1rem;
+}
+
+// Buttons
+.cta-button {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, rgba(42, 128, 128, 0.85), rgba(69, 150, 140, 0.85));
+  color: #f5f5dc;
+  border: 1px solid rgba(245, 245, 220, 0.4);
+  border-radius: 8px;
+  font-family: 'Georgia', serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(42, 128, 128, 0.2);
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  text-align: center;
+  backdrop-filter: blur(5px);
+  
+  &:hover {
+    background: linear-gradient(135deg, rgba(69, 150, 140, 0.9), rgba(42, 128, 128, 0.9));
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(42, 128, 128, 0.3);
+    border-color: rgba(245, 245, 220, 0.6);
+  }
+  
+  &:focus {
+    outline: 3px solid rgba(42, 128, 128, 0.5);
+    outline-offset: 3px;
+  }
+  
+  &:active {
+    transform: translateY(-1px);
+  }
+}
+
+// Content Typography
+.content-area {
+  padding: 3rem;
+  
+  h2 {
+    font-family: 'Georgia', serif;
+    font-size: 2rem;
+    color: #2a8080;
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+  }
+  
+  p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 1.5rem;
+    
+    &:last-of-type {
+      margin-bottom: 2rem;
+    }
+  }
+}
+
+// Feature Cards (large image cards)
+.feature-card {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.1);
+  background: rgba(245, 245, 220, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(245, 245, 220, 0.4);
+}
+
+.feature-image {
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.feature-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(42, 128, 128, 0.25) 100%);
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .card-image {
+    height: 220px;
+  }
+  
+  .card-content {
+    padding: 1.5rem;
+  }
+  
+  .card-title {
+    font-size: 1.5rem;
+  }
+  
+  .feature-image {
+    height: 350px;
+  }
+  
+  .content-area {
+    padding: 2rem;
+    
+    h2 {
+      font-size: 1.7rem;
+    }
+    
+    p {
+      font-size: 1rem;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 2rem 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.6rem;
+  }
+  
+  .card-image {
+    height: 180px;
+  }
+  
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .feature-image {
+    height: 280px;
+  }
+  
+  .cta-button {
+    font-size: 1rem;
+    padding: 0.9rem 2rem;
+  }
+}

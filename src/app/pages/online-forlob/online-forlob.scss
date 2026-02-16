@@ -1,0 +1,219 @@
+@import '../../shared/styles/shared';
+
+.digitale-produkter {
+  background-image: url('/digitaleprodukter.svg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  padding-top: 5rem;
+  position: relative;
+}
+
+.hero-section {
+  padding: 6rem 2rem 3rem;
+  text-align: center;
+  position: relative;
+}
+
+.hero-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-family: 'Georgia', serif;
+  font-size: 4rem;
+  font-weight: 300;
+  color: #2a8080;
+  font-style: italic;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  animation: fadeInUp 1s ease-out;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: #555;
+  margin: 0;
+  animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+// Main Content Section
+.main-content-section {
+  padding: 3rem 2rem 6rem;
+  animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.content-box {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: rgb(243 241 230 / 75%);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+h2 {
+  font-family: 'Georgia', serif;
+  font-size: 2rem;
+  font-weight: 300;
+  color: #2a8080;
+  font-style: italic;
+  margin: 0 0 1.5rem 0;
+}
+
+h3 {
+  font-family: 'Georgia', serif;
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: #2a8080;
+  font-style: italic;
+  margin: 2rem 0 1rem 0;
+}
+
+.content-layout {
+  position: relative;
+  color: #555;
+  
+  p {
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  
+  .intro-text {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+.benefit-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0;
+  
+  li {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.6;
+    
+    &::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #2a8080;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+  }
+}
+
+.cta-section {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(42, 128, 128, 0.2);
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, rgba(42, 128, 128, 0.85), rgba(69, 150, 140, 0.85));
+  color: #f5f5dc;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  font-family: 'Georgia', serif;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(42, 128, 128, 0.3);
+  text-align: center;
+  border: 2px solid transparent;
+  
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(42, 128, 128, 0.4);
+    background: linear-gradient(135deg, rgba(42, 128, 128, 0.95), rgba(69, 150, 140, 0.95));
+  }
+  
+  &:focus {
+    outline: none;
+    border-color: rgba(245, 245, 220, 0.8);
+    box-shadow: 0 8px 25px rgba(42, 128, 128, 0.5);
+  }
+}
+
+// Animations
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .content-box {
+    padding: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  h3 {
+    font-size: 1.35rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2.25rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  
+  .content-box {
+    padding: 1.5rem;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+  }
+  
+  .benefit-list li {
+    font-size: 1rem;
+    padding-left: 1.75rem;
+  }
+  
+  .cta-button {
+    padding: 0.875rem 2rem;
+    font-size: 1rem;
+  }
+}

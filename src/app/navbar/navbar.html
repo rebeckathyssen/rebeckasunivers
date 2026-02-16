@@ -1,0 +1,28 @@
+<nav class="navbar" [style.--scroll-opacity]="scrollOpacity()">
+  <div class="navbar-container">
+    <ul class="navbar-menu navbar-menu-left">
+      <li><a routerLink="/kropsterapi" routerLinkActive="active" class="navbar-link">Kropsterapi</a></li>
+      <li><a routerLink="/digitale-produkter" routerLinkActive="active" class="navbar-link">Digitale produkter</a></li>
+    </ul>
+    
+    <div class="navbar-brand">
+      <a routerLink="/" aria-label="Hjem">
+        <img src="rebeckasunivers-teal.svg" alt="Rebeckas Univers" class="logo logo-transparent" />
+        <img src="rebeckasunivers4.svg" alt="Rebeckas Univers" class="logo logo-scrolled" />
+      </a>
+    </div>
+    
+    <ul class="navbar-menu navbar-menu-right">
+      <!-- <li class="navbar-item navbar-item-dropdown">
+        <a routerLink="/det-kreative-hjorne" class="navbar-link">Mit kreative hjørne</a>
+        <ul class="dropdown-menu">
+          <li><a routerLink="/det-kreative-hjorne/maleboger" class="dropdown-link">Malebøger</a></li>
+          <li><a routerLink="/det-kreative-hjorne/mine-skriv" class="dropdown-link">Mine skriv</a></li>
+          <li><a routerLink="/det-kreative-hjorne/mine-apps" class="dropdown-link">Mine apps</a></li>
+        </ul>
+      </li> -->
+      <li><a routerLink="/min-historie" routerLinkActive="active" class="navbar-link">Min historie</a></li>
+      <li><a routerLink="/kontakt" routerLinkActive="active" class="navbar-link">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>

@@ -1,0 +1,20 @@
+@import '../../shared/styles/shared';
+
+// Page-specific styles only
+.intro-text {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  text-align: center;
+  
+  p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #333;
+  }
+}
+
+@media (max-width: 768px) {
+  .intro-text p {
+    font-size: 1rem;
+  }
+}
