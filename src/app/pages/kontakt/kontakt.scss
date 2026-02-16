@@ -184,19 +184,21 @@ h2 {
 .submit-button {
   width: 100%;
   padding: 1rem 2rem;
-  background: linear-gradient(135deg, #2a8080, #45968c);
-  color: #fff;
-  border: none;
-  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(42, 128, 128, 0.85), rgba(69, 150, 140, 0.85));
+  color: #f5f5dc;
+  border: 2px solid transparent;
+  border-radius: 50px;
   font-size: 1.1rem;
   font-weight: 500;
   font-family: 'Georgia', serif;
   cursor: pointer;
   transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(42, 128, 128, 0.3);
   
   &:hover:not(:disabled) {
-    transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(42, 128, 128, 0.3);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(42, 128, 128, 0.4);
+    background: linear-gradient(135deg, rgba(42, 128, 128, 0.95), rgba(69, 150, 140, 0.95));
   }
   
   &:focus {

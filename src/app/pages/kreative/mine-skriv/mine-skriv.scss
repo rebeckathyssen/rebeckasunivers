@@ -106,28 +106,29 @@
 
 .cta-button {
   padding: 1rem 2.5rem;
-  background: linear-gradient(135deg, #2a8080, #45968c);
+  background: linear-gradient(135deg, rgba(42, 128, 128, 0.85), rgba(69, 150, 140, 0.85));
   color: #f5f5dc;
-  border: 2px solid rgba(245, 245, 220, 0.5);
-  border-radius: 8px;
+  border: 2px solid transparent;
+  border-radius: 50px;
   font-family: 'Georgia', serif;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   font-weight: 500;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 15px rgba(42, 128, 128, 0.3);
   letter-spacing: 0.5px;
   margin-top: 1rem;
   
   &:hover {
-    background: linear-gradient(135deg, #45968c, #2a8080);
     transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 8px 25px rgba(42, 128, 128, 0.4);
+    background: linear-gradient(135deg, rgba(42, 128, 128, 0.95), rgba(69, 150, 140, 0.95));
   }
   
   &:focus {
-    outline: 3px solid #2a8080;
-    outline-offset: 3px;
+    outline: none;
+    border-color: rgba(245, 245, 220, 0.8);
+    box-shadow: 0 8px 25px rgba(42, 128, 128, 0.5);
   }
   
   &:active {
